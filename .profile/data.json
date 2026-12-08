@@ -1,7 +1,7 @@
 {
- "key": "17995fd8",
+ "key": "33d7c64e",
  "stars": 11,
- "contributions": 1106,
+ "contributions": 1112,
  "repos": 15,
  "followers": 2,
  "languages": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 8,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 8
  },
  "pins": [
@@ -226,8 +226,8 @@
    "topics": []
   },
   {
-   "name": "rytli",
-   "url": "https://github.com/eapzzz/rytli",
+   "name": "tend",
+   "url": "https://github.com/eapzzz/tend",
    "text": "A personal organizer for tasks, rhythms, wishlists, and games. Native Android + web, self-hosted. Planning stage.",
    "fork": false,
    "stars": 0,

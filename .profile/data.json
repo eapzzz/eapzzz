@@ -1,7 +1,7 @@
 {
- "key": "2a30eb47",
+ "key": "7b734349",
  "stars": 11,
- "contributions": 1350,
+ "contributions": 1372,
  "repos": 16,
  "followers": 2,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Kotlin",
-   1302549
+   1318082
   ],
   [
    "HTML",
@@ -19,11 +19,11 @@
   ],
   [
    "Svelte",
-   387847
+   391082
   ],
   [
    "TypeScript",
-   338572
+   342093
   ],
   [
    "CSS",
@@ -121,18 +121,22 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 39,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 8
  },
  "pins": [
@@ -237,7 +241,7 @@
   {
    "name": "tend",
    "url": "https://github.com/eapzzz/tend",
-   "text": "A personal organizer for tasks, rhythms, wishlists, and games. Native Android + web, self-hosted. Planning stage.",
+   "text": "Tasks, life rhythms, things to buy and games to play, calmly in one place. Native Android app and a web app on one small self-hosted server.",
    "fork": false,
    "stars": 0,
    "language": "Kotlin",
